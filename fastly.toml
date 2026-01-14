@@ -1,0 +1,15 @@
+# This file describes a Fastly Compute package. To learn more visit:
+# https://www.fastly.com/documentation/reference/compute/fastly-toml
+
+authors = ["rlabonte@gmail.com"]
+cloned_from = "https://github.com/fastly/compute-starter-kit-rust-default"
+description = "Example of using shielding on Fastly Compute"
+language = "rust"
+manifest_version = 3
+name = "fastly-compute-shield-example"
+service_id = ""
+
+[local_server]
+
+[scripts]
+  build = "cargo build --profile release"
